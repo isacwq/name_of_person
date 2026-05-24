@@ -2,5 +2,11 @@
 name = "name_of_person"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+description = "Presenting names of people in full, familiar, abbreviated, and initialized forms (but without titulation etc)"
+repository = "https://github.com/isacwq/name_of_person"
 
 [dependencies]
+regex = "1.10"
+
+[dev-dependencies]
