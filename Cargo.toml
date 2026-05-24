@@ -1,0 +1,6 @@
+[package]
+name = "name_of_person"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
